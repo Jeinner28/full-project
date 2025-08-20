@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Administrativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="panel-title">Panel Administrativo</h1>
+
+  <div id="login" class="login-card">
+    <h1>Puramelma | Panel Administrativo</h1>
+    <label>Ingrese la contraseña:</label>
+    <input type="password" id="secret" placeholder="Ingrese su clave">
+    <button id="enterBtn" class="btn neon-btn">Entrar</button>
+  </div>
+
+  <div id="panel" style="display:none;">
+    <div class="section card">
+      <h2>Configuración</h2>
+      <label>Total de tickets:</label>
+      <input type="number" id="totalTickets" min="1">
+      <button id="saveSettings" class="btn neon-btn">Guardar</button>
+      <div id="settingsMsg" class="notice"></div>
+    </div>
+
+    <div class="section card">
+      <h2>Compras pendientes</h2>
+      <div class="table-container">
+        <table class="styled-table">
+          <thead>
+            <tr><th>ID</th><th>Nombre</th><th>Email</th><th>Telefono</th><th>Tickets</th><th>Comprobante</th><th>Acciones</th></tr>
+          </thead>
+          <tbody id="pending"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section card">
+      <h2>Participantes aprobados</h2>
+      <div class="table-container">
+        <table class="styled-table">
+          <thead>
+            <tr><th>ID</th><th>Nombre</th><th>Email</th><th>Telefono</th><th>Tickets</th><th>Acciones</th></tr>
+          </thead>
+          <tbody id="approved"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+<script>
+let SECRET = null;
+
+document.getElementById('enterBtn').onclick = async () => {
+  SECRET = document.getElementById('secret').value;
+  // test secret
+  const test = await fetch('/api/admin/settings', { headers: { 'X-Admin-Secret': SECRET } });
+  if (test.status === 403) { alert('Clave incorrecta'); return; }
+  document.getElementById('login').style.display = 'none';
+  document.getElementById('panel').style.display = 'block';
+  await Promise.all([loadSettings(), loadPending(), loadApproved()]);
+};
+
+async function loadSettings(){
+  const res = await fetch('/api/admin/settings', { headers: { 'X-Admin-Secret': SECRET } });
+  const data = await res.json();
+  document.getElementById('totalTickets').value = data.totalTickets || 0;
+}
+
+document.getElementById('saveSettings').onclick = async () => {
+  const value = parseInt(document.getElementById('totalTickets').value);
+  const res = await fetch('/api/admin/settings/tickets', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Admin-Secret': SECRET },
+    body: JSON.stringify({ totalTickets: value })
+  });
+  const msg = document.getElementById('settingsMsg');
+  const data = await res.json();
+  if (!res.ok) msg.textContent = '❌ ' + (data.error || 'Error al guardar');
+  else {
+    msg.textContent = '✔ Total actualizado a ' + data.totalTickets;
+    await loadSettings();
+  }
+};
+
+async function loadPending(){
+  const res = await fetch('/api/admin/purchases?status=pending', { headers: { 'X-Admin-Secret': SECRET } });
+  const list = await res.json();
+  const tbody = document.getElementById('pending');
+  tbody.innerHTML = '';
+  (Array.isArray(list)?list:[]).forEach(p => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${p.id}</td>
+      <td>${p.name}</td>
+      <td>${p.email}</td>
+      <td>${p.phone}</td>
+      <td>${p.tickets.join(', ')}</td>
+      <td>${p.proof ? `<a href="${p.proof}" target="_blank">Ver</a>` : '—'}</td>
+      <td>
+        <button onclick="approve(${p.id})">Aceptar</button>
+        <button onclick="reject(${p.id})">Rechazar</button>
+      </td>`;
+    tbody.appendChild(tr);
+  });
+}
+
+async function loadApproved(){
+  const res = await fetch('/api/admin/purchases?status=approved', { headers: { 'X-Admin-Secret': SECRET } });
+  const list = await res.json();
+  const tbody = document.getElementById('approved');
+  tbody.innerHTML = '';
+  (Array.isArray(list)?list:[]).forEach(p => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${p.id}</td>
+      <td>${p.name}</td>
+      <td>${p.email}</td>
+      <td>${p.phone}</td>
+      <td>${p.tickets.join(', ')}</td>
+      <td>
+        <button onclick="viewTickets(${p.id})">Ver tickets</button>
+        <button onclick="modify(${p.id})">Modificar</button>
+        <button onclick="removeP(${p.id})">Eliminar</button>
+      </td>`;
+    tbody.appendChild(tr);
+  });
+}
+
+async function approve(id){
+  await fetch('/api/admin/purchases/'+id+'/approve', { method:'POST', headers: { 'X-Admin-Secret': SECRET } });
+  await Promise.all([loadPending(), loadApproved()]);
+}
+async function reject(id){
+  await fetch('/api/admin/purchases/'+id+'/reject', { method:'POST', headers: { 'X-Admin-Secret': SECRET } });
+  await loadPending();
+}
+async function viewTickets(id){
+  const res = await fetch('/api/admin/purchases/'+id, { headers: { 'X-Admin-Secret': SECRET } });
+  const p = await res.json();
+  alert('Tickets: ' + p.tickets.join(', '));
+}
+async function modify(id){
+  const name = prompt('Nuevo nombre:');
+  const email = prompt('Nuevo email:');
+  const phone = prompt('Nuevo telefono:');
+  if (!name || !email) return;
+  await fetch('/api/admin/purchases/'+id, {
+    method:'PUT',
+    headers: { 'Content-Type': 'application/json', 'X-Admin-Secret': SECRET },
+    body: JSON.stringify({ name, email, phone })
+  });
+  await loadApproved();
+}
+async function removeP(id){
+  if (!confirm('¿Eliminar participante y liberar tickets?')) return;
+  await fetch('/api/admin/purchases/'+id, { method:'DELETE', headers: { 'X-Admin-Secret': SECRET } });
+  await loadApproved();
+}
+</script>
+</body>
+</html>

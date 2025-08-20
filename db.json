@@ -1,0 +1,2127 @@
+{
+  "settings": {
+    "totalTickets": 500
+  },
+  "tickets": [
+    {
+      "id": 0,
+      "status": "approved"
+    },
+    {
+      "id": 1,
+      "status": "free"
+    },
+    {
+      "id": 2,
+      "status": "free"
+    },
+    {
+      "id": 3,
+      "status": "free"
+    },
+    {
+      "id": 4,
+      "status": "free"
+    },
+    {
+      "id": 5,
+      "status": "free"
+    },
+    {
+      "id": 6,
+      "status": "free"
+    },
+    {
+      "id": 7,
+      "status": "free"
+    },
+    {
+      "id": 8,
+      "status": "free"
+    },
+    {
+      "id": 9,
+      "status": "free"
+    },
+    {
+      "id": 10,
+      "status": "free"
+    },
+    {
+      "id": 11,
+      "status": "reserved"
+    },
+    {
+      "id": 12,
+      "status": "reserved"
+    },
+    {
+      "id": 13,
+      "status": "free"
+    },
+    {
+      "id": 14,
+      "status": "free"
+    },
+    {
+      "id": 15,
+      "status": "free"
+    },
+    {
+      "id": 16,
+      "status": "free"
+    },
+    {
+      "id": 17,
+      "status": "free"
+    },
+    {
+      "id": 18,
+      "status": "reserved"
+    },
+    {
+      "id": 19,
+      "status": "free"
+    },
+    {
+      "id": 20,
+      "status": "approved"
+    },
+    {
+      "id": 21,
+      "status": "approved"
+    },
+    {
+      "id": 22,
+      "status": "approved"
+    },
+    {
+      "id": 23,
+      "status": "approved"
+    },
+    {
+      "id": 24,
+      "status": "approved"
+    },
+    {
+      "id": 25,
+      "status": "free"
+    },
+    {
+      "id": 26,
+      "status": "free"
+    },
+    {
+      "id": 27,
+      "status": "reserved"
+    },
+    {
+      "id": 28,
+      "status": "free"
+    },
+    {
+      "id": 29,
+      "status": "free"
+    },
+    {
+      "id": 30,
+      "status": "free"
+    },
+    {
+      "id": 31,
+      "status": "free"
+    },
+    {
+      "id": 32,
+      "status": "reserved"
+    },
+    {
+      "id": 33,
+      "status": "approved"
+    },
+    {
+      "id": 34,
+      "status": "reserved"
+    },
+    {
+      "id": 35,
+      "status": "free"
+    },
+    {
+      "id": 36,
+      "status": "approved"
+    },
+    {
+      "id": 37,
+      "status": "approved"
+    },
+    {
+      "id": 38,
+      "status": "approved"
+    },
+    {
+      "id": 39,
+      "status": "free"
+    },
+    {
+      "id": 40,
+      "status": "free"
+    },
+    {
+      "id": 41,
+      "status": "free"
+    },
+    {
+      "id": 42,
+      "status": "free"
+    },
+    {
+      "id": 43,
+      "status": "free"
+    },
+    {
+      "id": 44,
+      "status": "approved"
+    },
+    {
+      "id": 45,
+      "status": "reserved"
+    },
+    {
+      "id": 46,
+      "status": "free"
+    },
+    {
+      "id": 47,
+      "status": "reserved"
+    },
+    {
+      "id": 48,
+      "status": "free"
+    },
+    {
+      "id": 49,
+      "status": "approved"
+    },
+    {
+      "id": 50,
+      "status": "free"
+    },
+    {
+      "id": 51,
+      "status": "free"
+    },
+    {
+      "id": 52,
+      "status": "approved"
+    },
+    {
+      "id": 53,
+      "status": "free"
+    },
+    {
+      "id": 54,
+      "status": "free"
+    },
+    {
+      "id": 55,
+      "status": "free"
+    },
+    {
+      "id": 56,
+      "status": "free"
+    },
+    {
+      "id": 57,
+      "status": "free"
+    },
+    {
+      "id": 58,
+      "status": "free"
+    },
+    {
+      "id": 59,
+      "status": "free"
+    },
+    {
+      "id": 60,
+      "status": "free"
+    },
+    {
+      "id": 61,
+      "status": "free"
+    },
+    {
+      "id": 62,
+      "status": "free"
+    },
+    {
+      "id": 63,
+      "status": "free"
+    },
+    {
+      "id": 64,
+      "status": "free"
+    },
+    {
+      "id": 65,
+      "status": "free"
+    },
+    {
+      "id": 66,
+      "status": "free"
+    },
+    {
+      "id": 67,
+      "status": "free"
+    },
+    {
+      "id": 68,
+      "status": "free"
+    },
+    {
+      "id": 69,
+      "status": "free"
+    },
+    {
+      "id": 70,
+      "status": "free"
+    },
+    {
+      "id": 71,
+      "status": "free"
+    },
+    {
+      "id": 72,
+      "status": "free"
+    },
+    {
+      "id": 73,
+      "status": "free"
+    },
+    {
+      "id": 74,
+      "status": "free"
+    },
+    {
+      "id": 75,
+      "status": "free"
+    },
+    {
+      "id": 76,
+      "status": "free"
+    },
+    {
+      "id": 77,
+      "status": "free"
+    },
+    {
+      "id": 78,
+      "status": "reserved"
+    },
+    {
+      "id": 79,
+      "status": "free"
+    },
+    {
+      "id": 80,
+      "status": "free"
+    },
+    {
+      "id": 81,
+      "status": "free"
+    },
+    {
+      "id": 82,
+      "status": "free"
+    },
+    {
+      "id": 83,
+      "status": "free"
+    },
+    {
+      "id": 84,
+      "status": "free"
+    },
+    {
+      "id": 85,
+      "status": "free"
+    },
+    {
+      "id": 86,
+      "status": "free"
+    },
+    {
+      "id": 87,
+      "status": "free"
+    },
+    {
+      "id": 88,
+      "status": "free"
+    },
+    {
+      "id": 89,
+      "status": "free"
+    },
+    {
+      "id": 90,
+      "status": "free"
+    },
+    {
+      "id": 91,
+      "status": "free"
+    },
+    {
+      "id": 92,
+      "status": "free"
+    },
+    {
+      "id": 93,
+      "status": "free"
+    },
+    {
+      "id": 94,
+      "status": "free"
+    },
+    {
+      "id": 95,
+      "status": "free"
+    },
+    {
+      "id": 96,
+      "status": "free"
+    },
+    {
+      "id": 97,
+      "status": "free"
+    },
+    {
+      "id": 98,
+      "status": "free"
+    },
+    {
+      "id": 99,
+      "status": "free"
+    },
+    {
+      "id": 100,
+      "status": "free"
+    },
+    {
+      "id": 101,
+      "status": "free"
+    },
+    {
+      "id": 102,
+      "status": "free"
+    },
+    {
+      "id": 103,
+      "status": "free"
+    },
+    {
+      "id": 104,
+      "status": "free"
+    },
+    {
+      "id": 105,
+      "status": "free"
+    },
+    {
+      "id": 106,
+      "status": "free"
+    },
+    {
+      "id": 107,
+      "status": "free"
+    },
+    {
+      "id": 108,
+      "status": "free"
+    },
+    {
+      "id": 109,
+      "status": "free"
+    },
+    {
+      "id": 110,
+      "status": "free"
+    },
+    {
+      "id": 111,
+      "status": "free"
+    },
+    {
+      "id": 112,
+      "status": "free"
+    },
+    {
+      "id": 113,
+      "status": "free"
+    },
+    {
+      "id": 114,
+      "status": "free"
+    },
+    {
+      "id": 115,
+      "status": "free"
+    },
+    {
+      "id": 116,
+      "status": "free"
+    },
+    {
+      "id": 117,
+      "status": "free"
+    },
+    {
+      "id": 118,
+      "status": "free"
+    },
+    {
+      "id": 119,
+      "status": "free"
+    },
+    {
+      "id": 120,
+      "status": "free"
+    },
+    {
+      "id": 121,
+      "status": "free"
+    },
+    {
+      "id": 122,
+      "status": "free"
+    },
+    {
+      "id": 123,
+      "status": "free"
+    },
+    {
+      "id": 124,
+      "status": "free"
+    },
+    {
+      "id": 125,
+      "status": "free"
+    },
+    {
+      "id": 126,
+      "status": "free"
+    },
+    {
+      "id": 127,
+      "status": "free"
+    },
+    {
+      "id": 128,
+      "status": "free"
+    },
+    {
+      "id": 129,
+      "status": "free"
+    },
+    {
+      "id": 130,
+      "status": "free"
+    },
+    {
+      "id": 131,
+      "status": "free"
+    },
+    {
+      "id": 132,
+      "status": "free"
+    },
+    {
+      "id": 133,
+      "status": "free"
+    },
+    {
+      "id": 134,
+      "status": "free"
+    },
+    {
+      "id": 135,
+      "status": "free"
+    },
+    {
+      "id": 136,
+      "status": "free"
+    },
+    {
+      "id": 137,
+      "status": "free"
+    },
+    {
+      "id": 138,
+      "status": "free"
+    },
+    {
+      "id": 139,
+      "status": "free"
+    },
+    {
+      "id": 140,
+      "status": "free"
+    },
+    {
+      "id": 141,
+      "status": "free"
+    },
+    {
+      "id": 142,
+      "status": "free"
+    },
+    {
+      "id": 143,
+      "status": "free"
+    },
+    {
+      "id": 144,
+      "status": "free"
+    },
+    {
+      "id": 145,
+      "status": "free"
+    },
+    {
+      "id": 146,
+      "status": "free"
+    },
+    {
+      "id": 147,
+      "status": "free"
+    },
+    {
+      "id": 148,
+      "status": "free"
+    },
+    {
+      "id": 149,
+      "status": "free"
+    },
+    {
+      "id": 150,
+      "status": "free"
+    },
+    {
+      "id": 151,
+      "status": "free"
+    },
+    {
+      "id": 152,
+      "status": "free"
+    },
+    {
+      "id": 153,
+      "status": "free"
+    },
+    {
+      "id": 154,
+      "status": "free"
+    },
+    {
+      "id": 155,
+      "status": "free"
+    },
+    {
+      "id": 156,
+      "status": "free"
+    },
+    {
+      "id": 157,
+      "status": "free"
+    },
+    {
+      "id": 158,
+      "status": "free"
+    },
+    {
+      "id": 159,
+      "status": "free"
+    },
+    {
+      "id": 160,
+      "status": "free"
+    },
+    {
+      "id": 161,
+      "status": "free"
+    },
+    {
+      "id": 162,
+      "status": "free"
+    },
+    {
+      "id": 163,
+      "status": "free"
+    },
+    {
+      "id": 164,
+      "status": "free"
+    },
+    {
+      "id": 165,
+      "status": "free"
+    },
+    {
+      "id": 166,
+      "status": "free"
+    },
+    {
+      "id": 167,
+      "status": "free"
+    },
+    {
+      "id": 168,
+      "status": "free"
+    },
+    {
+      "id": 169,
+      "status": "free"
+    },
+    {
+      "id": 170,
+      "status": "free"
+    },
+    {
+      "id": 171,
+      "status": "free"
+    },
+    {
+      "id": 172,
+      "status": "free"
+    },
+    {
+      "id": 173,
+      "status": "free"
+    },
+    {
+      "id": 174,
+      "status": "free"
+    },
+    {
+      "id": 175,
+      "status": "free"
+    },
+    {
+      "id": 176,
+      "status": "free"
+    },
+    {
+      "id": 177,
+      "status": "free"
+    },
+    {
+      "id": 178,
+      "status": "free"
+    },
+    {
+      "id": 179,
+      "status": "free"
+    },
+    {
+      "id": 180,
+      "status": "free"
+    },
+    {
+      "id": 181,
+      "status": "free"
+    },
+    {
+      "id": 182,
+      "status": "free"
+    },
+    {
+      "id": 183,
+      "status": "free"
+    },
+    {
+      "id": 184,
+      "status": "free"
+    },
+    {
+      "id": 185,
+      "status": "free"
+    },
+    {
+      "id": 186,
+      "status": "free"
+    },
+    {
+      "id": 187,
+      "status": "free"
+    },
+    {
+      "id": 188,
+      "status": "free"
+    },
+    {
+      "id": 189,
+      "status": "free"
+    },
+    {
+      "id": 190,
+      "status": "free"
+    },
+    {
+      "id": 191,
+      "status": "free"
+    },
+    {
+      "id": 192,
+      "status": "free"
+    },
+    {
+      "id": 193,
+      "status": "free"
+    },
+    {
+      "id": 194,
+      "status": "free"
+    },
+    {
+      "id": 195,
+      "status": "free"
+    },
+    {
+      "id": 196,
+      "status": "free"
+    },
+    {
+      "id": 197,
+      "status": "free"
+    },
+    {
+      "id": 198,
+      "status": "free"
+    },
+    {
+      "id": 199,
+      "status": "free"
+    },
+    {
+      "id": 200,
+      "status": "free"
+    },
+    {
+      "id": 201,
+      "status": "free"
+    },
+    {
+      "id": 202,
+      "status": "free"
+    },
+    {
+      "id": 203,
+      "status": "free"
+    },
+    {
+      "id": 204,
+      "status": "free"
+    },
+    {
+      "id": 205,
+      "status": "free"
+    },
+    {
+      "id": 206,
+      "status": "free"
+    },
+    {
+      "id": 207,
+      "status": "free"
+    },
+    {
+      "id": 208,
+      "status": "free"
+    },
+    {
+      "id": 209,
+      "status": "free"
+    },
+    {
+      "id": 210,
+      "status": "free"
+    },
+    {
+      "id": 211,
+      "status": "free"
+    },
+    {
+      "id": 212,
+      "status": "free"
+    },
+    {
+      "id": 213,
+      "status": "free"
+    },
+    {
+      "id": 214,
+      "status": "free"
+    },
+    {
+      "id": 215,
+      "status": "free"
+    },
+    {
+      "id": 216,
+      "status": "free"
+    },
+    {
+      "id": 217,
+      "status": "free"
+    },
+    {
+      "id": 218,
+      "status": "free"
+    },
+    {
+      "id": 219,
+      "status": "free"
+    },
+    {
+      "id": 220,
+      "status": "free"
+    },
+    {
+      "id": 221,
+      "status": "free"
+    },
+    {
+      "id": 222,
+      "status": "free"
+    },
+    {
+      "id": 223,
+      "status": "free"
+    },
+    {
+      "id": 224,
+      "status": "free"
+    },
+    {
+      "id": 225,
+      "status": "free"
+    },
+    {
+      "id": 226,
+      "status": "free"
+    },
+    {
+      "id": 227,
+      "status": "free"
+    },
+    {
+      "id": 228,
+      "status": "free"
+    },
+    {
+      "id": 229,
+      "status": "free"
+    },
+    {
+      "id": 230,
+      "status": "free"
+    },
+    {
+      "id": 231,
+      "status": "free"
+    },
+    {
+      "id": 232,
+      "status": "free"
+    },
+    {
+      "id": 233,
+      "status": "free"
+    },
+    {
+      "id": 234,
+      "status": "free"
+    },
+    {
+      "id": 235,
+      "status": "free"
+    },
+    {
+      "id": 236,
+      "status": "free"
+    },
+    {
+      "id": 237,
+      "status": "free"
+    },
+    {
+      "id": 238,
+      "status": "free"
+    },
+    {
+      "id": 239,
+      "status": "free"
+    },
+    {
+      "id": 240,
+      "status": "free"
+    },
+    {
+      "id": 241,
+      "status": "free"
+    },
+    {
+      "id": 242,
+      "status": "free"
+    },
+    {
+      "id": 243,
+      "status": "free"
+    },
+    {
+      "id": 244,
+      "status": "free"
+    },
+    {
+      "id": 245,
+      "status": "free"
+    },
+    {
+      "id": 246,
+      "status": "free"
+    },
+    {
+      "id": 247,
+      "status": "free"
+    },
+    {
+      "id": 248,
+      "status": "free"
+    },
+    {
+      "id": 249,
+      "status": "free"
+    },
+    {
+      "id": 250,
+      "status": "free"
+    },
+    {
+      "id": 251,
+      "status": "free"
+    },
+    {
+      "id": 252,
+      "status": "free"
+    },
+    {
+      "id": 253,
+      "status": "free"
+    },
+    {
+      "id": 254,
+      "status": "free"
+    },
+    {
+      "id": 255,
+      "status": "free"
+    },
+    {
+      "id": 256,
+      "status": "free"
+    },
+    {
+      "id": 257,
+      "status": "free"
+    },
+    {
+      "id": 258,
+      "status": "free"
+    },
+    {
+      "id": 259,
+      "status": "free"
+    },
+    {
+      "id": 260,
+      "status": "free"
+    },
+    {
+      "id": 261,
+      "status": "free"
+    },
+    {
+      "id": 262,
+      "status": "free"
+    },
+    {
+      "id": 263,
+      "status": "free"
+    },
+    {
+      "id": 264,
+      "status": "free"
+    },
+    {
+      "id": 265,
+      "status": "free"
+    },
+    {
+      "id": 266,
+      "status": "free"
+    },
+    {
+      "id": 267,
+      "status": "free"
+    },
+    {
+      "id": 268,
+      "status": "free"
+    },
+    {
+      "id": 269,
+      "status": "free"
+    },
+    {
+      "id": 270,
+      "status": "free"
+    },
+    {
+      "id": 271,
+      "status": "free"
+    },
+    {
+      "id": 272,
+      "status": "free"
+    },
+    {
+      "id": 273,
+      "status": "free"
+    },
+    {
+      "id": 274,
+      "status": "free"
+    },
+    {
+      "id": 275,
+      "status": "free"
+    },
+    {
+      "id": 276,
+      "status": "free"
+    },
+    {
+      "id": 277,
+      "status": "free"
+    },
+    {
+      "id": 278,
+      "status": "free"
+    },
+    {
+      "id": 279,
+      "status": "free"
+    },
+    {
+      "id": 280,
+      "status": "free"
+    },
+    {
+      "id": 281,
+      "status": "free"
+    },
+    {
+      "id": 282,
+      "status": "free"
+    },
+    {
+      "id": 283,
+      "status": "free"
+    },
+    {
+      "id": 284,
+      "status": "free"
+    },
+    {
+      "id": 285,
+      "status": "free"
+    },
+    {
+      "id": 286,
+      "status": "free"
+    },
+    {
+      "id": 287,
+      "status": "free"
+    },
+    {
+      "id": 288,
+      "status": "free"
+    },
+    {
+      "id": 289,
+      "status": "free"
+    },
+    {
+      "id": 290,
+      "status": "free"
+    },
+    {
+      "id": 291,
+      "status": "free"
+    },
+    {
+      "id": 292,
+      "status": "free"
+    },
+    {
+      "id": 293,
+      "status": "free"
+    },
+    {
+      "id": 294,
+      "status": "free"
+    },
+    {
+      "id": 295,
+      "status": "free"
+    },
+    {
+      "id": 296,
+      "status": "free"
+    },
+    {
+      "id": 297,
+      "status": "free"
+    },
+    {
+      "id": 298,
+      "status": "free"
+    },
+    {
+      "id": 299,
+      "status": "free"
+    },
+    {
+      "id": 300,
+      "status": "free"
+    },
+    {
+      "id": 301,
+      "status": "free"
+    },
+    {
+      "id": 302,
+      "status": "free"
+    },
+    {
+      "id": 303,
+      "status": "free"
+    },
+    {
+      "id": 304,
+      "status": "free"
+    },
+    {
+      "id": 305,
+      "status": "free"
+    },
+    {
+      "id": 306,
+      "status": "free"
+    },
+    {
+      "id": 307,
+      "status": "free"
+    },
+    {
+      "id": 308,
+      "status": "free"
+    },
+    {
+      "id": 309,
+      "status": "free"
+    },
+    {
+      "id": 310,
+      "status": "free"
+    },
+    {
+      "id": 311,
+      "status": "free"
+    },
+    {
+      "id": 312,
+      "status": "free"
+    },
+    {
+      "id": 313,
+      "status": "free"
+    },
+    {
+      "id": 314,
+      "status": "free"
+    },
+    {
+      "id": 315,
+      "status": "free"
+    },
+    {
+      "id": 316,
+      "status": "free"
+    },
+    {
+      "id": 317,
+      "status": "free"
+    },
+    {
+      "id": 318,
+      "status": "free"
+    },
+    {
+      "id": 319,
+      "status": "free"
+    },
+    {
+      "id": 320,
+      "status": "free"
+    },
+    {
+      "id": 321,
+      "status": "free"
+    },
+    {
+      "id": 322,
+      "status": "free"
+    },
+    {
+      "id": 323,
+      "status": "free"
+    },
+    {
+      "id": 324,
+      "status": "free"
+    },
+    {
+      "id": 325,
+      "status": "free"
+    },
+    {
+      "id": 326,
+      "status": "free"
+    },
+    {
+      "id": 327,
+      "status": "free"
+    },
+    {
+      "id": 328,
+      "status": "free"
+    },
+    {
+      "id": 329,
+      "status": "free"
+    },
+    {
+      "id": 330,
+      "status": "free"
+    },
+    {
+      "id": 331,
+      "status": "free"
+    },
+    {
+      "id": 332,
+      "status": "free"
+    },
+    {
+      "id": 333,
+      "status": "free"
+    },
+    {
+      "id": 334,
+      "status": "free"
+    },
+    {
+      "id": 335,
+      "status": "free"
+    },
+    {
+      "id": 336,
+      "status": "free"
+    },
+    {
+      "id": 337,
+      "status": "free"
+    },
+    {
+      "id": 338,
+      "status": "free"
+    },
+    {
+      "id": 339,
+      "status": "free"
+    },
+    {
+      "id": 340,
+      "status": "free"
+    },
+    {
+      "id": 341,
+      "status": "free"
+    },
+    {
+      "id": 342,
+      "status": "free"
+    },
+    {
+      "id": 343,
+      "status": "free"
+    },
+    {
+      "id": 344,
+      "status": "free"
+    },
+    {
+      "id": 345,
+      "status": "free"
+    },
+    {
+      "id": 346,
+      "status": "free"
+    },
+    {
+      "id": 347,
+      "status": "free"
+    },
+    {
+      "id": 348,
+      "status": "free"
+    },
+    {
+      "id": 349,
+      "status": "free"
+    },
+    {
+      "id": 350,
+      "status": "free"
+    },
+    {
+      "id": 351,
+      "status": "free"
+    },
+    {
+      "id": 352,
+      "status": "free"
+    },
+    {
+      "id": 353,
+      "status": "free"
+    },
+    {
+      "id": 354,
+      "status": "free"
+    },
+    {
+      "id": 355,
+      "status": "free"
+    },
+    {
+      "id": 356,
+      "status": "free"
+    },
+    {
+      "id": 357,
+      "status": "free"
+    },
+    {
+      "id": 358,
+      "status": "free"
+    },
+    {
+      "id": 359,
+      "status": "free"
+    },
+    {
+      "id": 360,
+      "status": "free"
+    },
+    {
+      "id": 361,
+      "status": "free"
+    },
+    {
+      "id": 362,
+      "status": "free"
+    },
+    {
+      "id": 363,
+      "status": "free"
+    },
+    {
+      "id": 364,
+      "status": "free"
+    },
+    {
+      "id": 365,
+      "status": "free"
+    },
+    {
+      "id": 366,
+      "status": "free"
+    },
+    {
+      "id": 367,
+      "status": "free"
+    },
+    {
+      "id": 368,
+      "status": "free"
+    },
+    {
+      "id": 369,
+      "status": "free"
+    },
+    {
+      "id": 370,
+      "status": "free"
+    },
+    {
+      "id": 371,
+      "status": "free"
+    },
+    {
+      "id": 372,
+      "status": "free"
+    },
+    {
+      "id": 373,
+      "status": "free"
+    },
+    {
+      "id": 374,
+      "status": "free"
+    },
+    {
+      "id": 375,
+      "status": "free"
+    },
+    {
+      "id": 376,
+      "status": "free"
+    },
+    {
+      "id": 377,
+      "status": "free"
+    },
+    {
+      "id": 378,
+      "status": "free"
+    },
+    {
+      "id": 379,
+      "status": "free"
+    },
+    {
+      "id": 380,
+      "status": "free"
+    },
+    {
+      "id": 381,
+      "status": "free"
+    },
+    {
+      "id": 382,
+      "status": "free"
+    },
+    {
+      "id": 383,
+      "status": "free"
+    },
+    {
+      "id": 384,
+      "status": "free"
+    },
+    {
+      "id": 385,
+      "status": "free"
+    },
+    {
+      "id": 386,
+      "status": "free"
+    },
+    {
+      "id": 387,
+      "status": "free"
+    },
+    {
+      "id": 388,
+      "status": "free"
+    },
+    {
+      "id": 389,
+      "status": "free"
+    },
+    {
+      "id": 390,
+      "status": "free"
+    },
+    {
+      "id": 391,
+      "status": "free"
+    },
+    {
+      "id": 392,
+      "status": "free"
+    },
+    {
+      "id": 393,
+      "status": "free"
+    },
+    {
+      "id": 394,
+      "status": "free"
+    },
+    {
+      "id": 395,
+      "status": "free"
+    },
+    {
+      "id": 396,
+      "status": "free"
+    },
+    {
+      "id": 397,
+      "status": "free"
+    },
+    {
+      "id": 398,
+      "status": "free"
+    },
+    {
+      "id": 399,
+      "status": "free"
+    },
+    {
+      "id": 400,
+      "status": "free"
+    },
+    {
+      "id": 401,
+      "status": "free"
+    },
+    {
+      "id": 402,
+      "status": "free"
+    },
+    {
+      "id": 403,
+      "status": "free"
+    },
+    {
+      "id": 404,
+      "status": "free"
+    },
+    {
+      "id": 405,
+      "status": "free"
+    },
+    {
+      "id": 406,
+      "status": "free"
+    },
+    {
+      "id": 407,
+      "status": "free"
+    },
+    {
+      "id": 408,
+      "status": "free"
+    },
+    {
+      "id": 409,
+      "status": "free"
+    },
+    {
+      "id": 410,
+      "status": "free"
+    },
+    {
+      "id": 411,
+      "status": "free"
+    },
+    {
+      "id": 412,
+      "status": "approved"
+    },
+    {
+      "id": 413,
+      "status": "free"
+    },
+    {
+      "id": 414,
+      "status": "free"
+    },
+    {
+      "id": 415,
+      "status": "free"
+    },
+    {
+      "id": 416,
+      "status": "free"
+    },
+    {
+      "id": 417,
+      "status": "free"
+    },
+    {
+      "id": 418,
+      "status": "free"
+    },
+    {
+      "id": 419,
+      "status": "free"
+    },
+    {
+      "id": 420,
+      "status": "free"
+    },
+    {
+      "id": 421,
+      "status": "free"
+    },
+    {
+      "id": 422,
+      "status": "free"
+    },
+    {
+      "id": 423,
+      "status": "free"
+    },
+    {
+      "id": 424,
+      "status": "free"
+    },
+    {
+      "id": 425,
+      "status": "free"
+    },
+    {
+      "id": 426,
+      "status": "free"
+    },
+    {
+      "id": 427,
+      "status": "free"
+    },
+    {
+      "id": 428,
+      "status": "free"
+    },
+    {
+      "id": 429,
+      "status": "free"
+    },
+    {
+      "id": 430,
+      "status": "free"
+    },
+    {
+      "id": 431,
+      "status": "free"
+    },
+    {
+      "id": 432,
+      "status": "free"
+    },
+    {
+      "id": 433,
+      "status": "free"
+    },
+    {
+      "id": 434,
+      "status": "free"
+    },
+    {
+      "id": 435,
+      "status": "free"
+    },
+    {
+      "id": 436,
+      "status": "free"
+    },
+    {
+      "id": 437,
+      "status": "free"
+    },
+    {
+      "id": 438,
+      "status": "free"
+    },
+    {
+      "id": 439,
+      "status": "free"
+    },
+    {
+      "id": 440,
+      "status": "free"
+    },
+    {
+      "id": 441,
+      "status": "free"
+    },
+    {
+      "id": 442,
+      "status": "free"
+    },
+    {
+      "id": 443,
+      "status": "free"
+    },
+    {
+      "id": 444,
+      "status": "free"
+    },
+    {
+      "id": 445,
+      "status": "free"
+    },
+    {
+      "id": 446,
+      "status": "free"
+    },
+    {
+      "id": 447,
+      "status": "free"
+    },
+    {
+      "id": 448,
+      "status": "free"
+    },
+    {
+      "id": 449,
+      "status": "free"
+    },
+    {
+      "id": 450,
+      "status": "free"
+    },
+    {
+      "id": 451,
+      "status": "free"
+    },
+    {
+      "id": 452,
+      "status": "free"
+    },
+    {
+      "id": 453,
+      "status": "free"
+    },
+    {
+      "id": 454,
+      "status": "free"
+    },
+    {
+      "id": 455,
+      "status": "free"
+    },
+    {
+      "id": 456,
+      "status": "free"
+    },
+    {
+      "id": 457,
+      "status": "free"
+    },
+    {
+      "id": 458,
+      "status": "free"
+    },
+    {
+      "id": 459,
+      "status": "free"
+    },
+    {
+      "id": 460,
+      "status": "free"
+    },
+    {
+      "id": 461,
+      "status": "free"
+    },
+    {
+      "id": 462,
+      "status": "free"
+    },
+    {
+      "id": 463,
+      "status": "approved"
+    },
+    {
+      "id": 464,
+      "status": "approved"
+    },
+    {
+      "id": 465,
+      "status": "approved"
+    },
+    {
+      "id": 466,
+      "status": "free"
+    },
+    {
+      "id": 467,
+      "status": "free"
+    },
+    {
+      "id": 468,
+      "status": "free"
+    },
+    {
+      "id": 469,
+      "status": "free"
+    },
+    {
+      "id": 470,
+      "status": "free"
+    },
+    {
+      "id": 471,
+      "status": "free"
+    },
+    {
+      "id": 472,
+      "status": "free"
+    },
+    {
+      "id": 473,
+      "status": "free"
+    },
+    {
+      "id": 474,
+      "status": "free"
+    },
+    {
+      "id": 475,
+      "status": "free"
+    },
+    {
+      "id": 476,
+      "status": "free"
+    },
+    {
+      "id": 477,
+      "status": "free"
+    },
+    {
+      "id": 478,
+      "status": "free"
+    },
+    {
+      "id": 479,
+      "status": "free"
+    },
+    {
+      "id": 480,
+      "status": "free"
+    },
+    {
+      "id": 481,
+      "status": "free"
+    },
+    {
+      "id": 482,
+      "status": "free"
+    },
+    {
+      "id": 483,
+      "status": "approved"
+    },
+    {
+      "id": 484,
+      "status": "free"
+    },
+    {
+      "id": 485,
+      "status": "free"
+    },
+    {
+      "id": 486,
+      "status": "approved"
+    },
+    {
+      "id": 487,
+      "status": "free"
+    },
+    {
+      "id": 488,
+      "status": "free"
+    },
+    {
+      "id": 489,
+      "status": "free"
+    },
+    {
+      "id": 490,
+      "status": "free"
+    },
+    {
+      "id": 491,
+      "status": "free"
+    },
+    {
+      "id": 492,
+      "status": "free"
+    },
+    {
+      "id": 493,
+      "status": "free"
+    },
+    {
+      "id": 494,
+      "status": "free"
+    },
+    {
+      "id": 495,
+      "status": "free"
+    },
+    {
+      "id": 496,
+      "status": "free"
+    },
+    {
+      "id": 497,
+      "status": "free"
+    },
+    {
+      "id": 498,
+      "status": "free"
+    },
+    {
+      "id": 499,
+      "status": "free"
+    }
+  ],
+  "purchases": [
+    {
+      "id": 1755663302113,
+      "name": "Jeinner Marín",
+      "email": "jeinnermarin28@gmail.com",
+      "phone": "jeinnermarin28@gmail.com",
+      "tickets": [
+        485
+      ],
+      "status": "rejected",
+      "proof": "/uploads/proof-1755663302107-252163591.jpeg",
+      "createdAt": "2025-08-20T04:15:02.113Z"
+    },
+    {
+      "id": 1755664126533,
+      "name": "Jeinner Zinli",
+      "email": "puramelma28@gmail.com",
+      "phone": "puramelma28@gmail.com",
+      "tickets": [
+        484
+      ],
+      "status": "rejected",
+      "proof": "/uploads/proof-1755664126527-713390607.jpeg",
+      "createdAt": "2025-08-20T04:28:46.533Z"
+    },
+    {
+      "id": 1755664214898,
+      "name": "Jeinner Zinli",
+      "email": "sorynyonescu@yahoo.com",
+      "phone": "40755859250",
+      "tickets": [
+        486
+      ],
+      "status": "approved",
+      "proof": "/uploads/proof-1755664214892-753639689.jpeg",
+      "createdAt": "2025-08-20T04:30:14.898Z"
+    },
+    {
+      "id": 1755664979190,
+      "name": "Bryant Rojas",
+      "email": "bryantchinazo@gmail.com",
+      "phone": "04242104172",
+      "tickets": [
+        463,
+        483
+      ],
+      "status": "approved",
+      "proof": "/uploads/proof-1755664979186-970370807.jpeg",
+      "createdAt": "2025-08-20T04:42:59.190Z"
+    },
+    {
+      "id": 1755666417577,
+      "name": "Mihaela Diaconu",
+      "email": "emibradea@yahoo.com",
+      "phone": "40735071160",
+      "tickets": [
+        464,
+        465
+      ],
+      "status": "approved",
+      "proof": "/uploads/proof-1755666417573-752950307.jpeg",
+      "createdAt": "2025-08-20T05:06:57.577Z"
+    },
+    {
+      "id": 1755673284838,
+      "name": "Oscar",
+      "email": "puramelma28@gmail.com",
+      "phone": "04129309984",
+      "tickets": [
+        412
+      ],
+      "status": "approved",
+      "proof": "/uploads/proof-1755673284767-488786730.png",
+      "createdAt": "2025-08-20T07:01:24.838Z"
+    },
+    {
+      "id": 1755676035940,
+      "name": "Luisda",
+      "email": "luisa@luisa.com",
+      "phone": "032323",
+      "tickets": [
+        0,
+        36,
+        37,
+        52,
+        33,
+        38,
+        49,
+        44,
+        24,
+        23,
+        22,
+        21,
+        20
+      ],
+      "status": "approved",
+      "proof": "/uploads/proof-1755676035928-261619687.jpeg",
+      "createdAt": "2025-08-20T07:47:15.940Z"
+    },
+    {
+      "id": 1755676108043,
+      "name": "Daniela",
+      "email": "Daniela@daniela.com",
+      "phone": "033232323",
+      "tickets": [
+        45,
+        27,
+        32,
+        34,
+        18,
+        12,
+        11,
+        47,
+        78
+      ],
+      "status": "pending",
+      "proof": "/uploads/proof-1755676108025-712899630.jpeg",
+      "createdAt": "2025-08-20T07:48:28.043Z"
+    }
+  ]
+}
